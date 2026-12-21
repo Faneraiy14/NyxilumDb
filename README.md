@@ -8,6 +8,8 @@ for durability — inspired by the internals of Redis/SQLite. One of three
 (the other two: [nyxilum-mcp](https://github.com/Faneraiy14/NyxilumMcp) — already
 done; a custom HTTP server — still in the backlog).
 
+Part of [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.md), my personal software brand.
+
 ## Why not just a `Dictionary` with `File.WriteAllText`
 
 Because then a process crash mid-write means lost/corrupted data. The WAL
