@@ -8,6 +8,8 @@
 (інші два: [nyxilum-mcp](https://github.com/Faneraiy14/NyxilumMcp) — уже
 готовий; власний HTTP-сервер — поки в беклозі).
 
+Частина [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md) — мого особистого бренду програм.
+
 ## Чому не просто `Dictionary` з `File.WriteAllText`
 
 Тому що тоді збій процесу посеред запису означає втрату/пошкодження
